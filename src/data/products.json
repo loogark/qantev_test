@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1",
+    "name": "Wireless Bluetooth Headphones",
+    "category": "electronics",
+    "price": 299.99,
+    "stockQuantity": 150,
+    "launchDate": "2024-01-15",
+    "specifications": [
+      { "key": "Battery Life", "value": "30 hours" },
+      { "key": "Bluetooth Version", "value": "5.2" },
+      { "key": "Weight", "value": "250g" }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Ergonomic Office Chair",
+    "category": "home",
+    "price": 449.99,
+    "stockQuantity": 45,
+    "launchDate": "2024-02-20",
+    "specifications": [
+      { "key": "Material", "value": "Mesh and Steel" },
+      { "key": "Max Weight", "value": "150kg" },
+      { "key": "Adjustable Height", "value": "Yes" }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Running Shoes - Pro Series",
+    "category": "sports",
+    "price": 129.99,
+    "stockQuantity": 200,
+    "launchDate": "2024-03-10",
+    "specifications": [
+      { "key": "Size Range", "value": "US 6-13" },
+      { "key": "Material", "value": "Breathable Mesh" },
+      { "key": "Sole Type", "value": "Rubber" }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Smart Watch Series X",
+    "category": "electronics",
+    "price": 399.99,
+    "stockQuantity": 80,
+    "launchDate": "2024-01-05",
+    "specifications": [
+      { "key": "Display", "value": "1.9 inch AMOLED" },
+      { "key": "Water Resistance", "value": "IP68" },
+      { "key": "Battery", "value": "7 days" }
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Organic Cotton T-Shirt",
+    "category": "clothing",
+    "price": 29.99,
+    "stockQuantity": 500,
+    "launchDate": "2024-04-01",
+    "specifications": [
+      { "key": "Material", "value": "100% Organic Cotton" },
+      { "key": "Available Colors", "value": "Black, White, Navy" },
+      { "key": "Sizes", "value": "XS to XXL" }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Stainless Steel Water Bottle",
+    "category": "sports",
+    "price": 24.99,
+    "stockQuantity": 300,
+    "launchDate": "2024-02-15",
+    "specifications": [
+      { "key": "Capacity", "value": "750ml" },
+      { "key": "Insulation", "value": "Double Wall" },
+      { "key": "Material", "value": "18/8 Stainless Steel" }
+    ]
+  }
+]

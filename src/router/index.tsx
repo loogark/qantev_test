@@ -1,9 +1,14 @@
-import { BrowserRouter, Routes } from "react-router-dom";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { Products } from "../pages/Products";
+import { ProductForm } from "../pages/ProductForm";
 
 export function Router() {
   return (
     <BrowserRouter>
-      <Routes>{/* Define your routes here */}</Routes>
+      <Routes>
+        <Route path="/products" element={<Products />} />
+        <Route path="/products/:id" element={<ProductForm />} />
+      </Routes>
     </BrowserRouter>
   );
 }
